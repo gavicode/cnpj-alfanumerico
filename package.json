@@ -1,0 +1,38 @@
+{
+  "name": "cnpj-alfanumerico",
+  "version": "0.1.0",
+  "description": "Validação, geração, máscara, CLI, processamento em lote e scanner de legado para o CNPJ alfanumérico brasileiro (2026). Zero dependências. | Validate, generate, mask, CLI, batch and legacy-scan for Brazil's alphanumeric CNPJ.",
+  "type": "module",
+  "main": "dist/src/cnpj.js",
+  "types": "dist/src/cnpj.d.ts",
+  "bin": {
+    "cnpj": "dist/src/cli.js"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test dist/test/*.test.js",
+    "cli": "tsc && node dist/cli.js"
+  },
+  "keywords": [
+    "cnpj",
+    "cnpj-alfanumerico",
+    "brasil",
+    "validacao",
+    "receita-federal",
+    "alphanumeric",
+    "validator",
+    "generator"
+  ],
+  "license": "MIT",
+  "author": "gavicoding",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^5.6.0"
+  }
+}
