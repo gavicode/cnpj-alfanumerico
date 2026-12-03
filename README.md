@@ -1,3 +1,5 @@
+<p align="center"><img src="banner.svg" alt="cnpj-alfanumerico" width="100%"></p>
+
 # cnpj-alfanumerico
 
 > Validate, generate, mask, batch-check and **scan legacy code** for Brazil's new **alphanumeric CNPJ** (effective 2026). Zero dependencies, TypeScript, works in Node and the browser.
