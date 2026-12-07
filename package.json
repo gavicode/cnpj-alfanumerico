@@ -30,7 +30,7 @@
     "generator"
   ],
   "license": "MIT",
-  "author": "gavicoding",
+  "author": "gavicode",
   "devDependencies": {
     "@types/node": "^26.6.11",
     "typescript": "^5.6.0"
